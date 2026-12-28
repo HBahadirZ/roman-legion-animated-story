@@ -1,6 +1,6 @@
 # Life as a Roman Legionary
 
-Episode 1 of the history channel Two Lenses, drawn and animated in code with [Remotion](https://www.remotion.dev). It follows a young recruit in the Roman legions to the year 9 AD.
+An illustrated history video, drawn and animated in code with [Remotion](https://www.remotion.dev). It follows a young recruit in the Roman legions to the year 9 AD.
 
 ```bash
 npm install

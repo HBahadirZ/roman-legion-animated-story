@@ -1,5 +1,5 @@
 import React from "react";
-import { interpolate, staticFile } from "remotion";
+import { interpolate } from "remotion";
 import { C } from "../lib/theme";
 import { useScene, prog, lerp, rand } from "../lib/timing";
 import { Stage, Shot } from "../lib/Stage";
@@ -395,7 +395,7 @@ export const S11: React.FC = () => {
 
       <Shot f={f} from={next} to={end + 170}>
         <Txt x={960} y={110} size={54} color={C.grey}>
-          next time on Two Lenses
+          next time
         </Txt>
         <Pop f={f} at={at("medieval")} x={960} y={210}>
           <Txt x={0} y={0} size={96} font="marker" color={C.roman}>
@@ -439,7 +439,6 @@ export const S11: React.FC = () => {
       {/* End-screen hold: space for YouTube end-screen elements */}
       <Fade o={prog(f, end + 10, 15)}>
         <rect x={0} y={0} width={1920} height={1080} fill="#141B33" />
-        <image href={staticFile("brand.png")} x={60} y={0} width={1800} height={1080} />
       </Fade>
     </Stage>
   );

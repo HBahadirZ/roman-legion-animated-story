@@ -42,7 +42,7 @@ export const SCENES: { id: string; text: string }[] = [
   },
   {
     id: "s11",
-    text: "Two men. The same forest. One was a professional soldier serving the most powerful state on Earth. The other was a farmer defending his land. Which one was the hero depends entirely on which lens you look through. Next time on Two Lenses: life as a medieval peasant, and the lord who owned the ground beneath your feet. Subscribe, so you don't miss it.",
+    text: "Two men. The same forest. One was a professional soldier serving the most powerful state on Earth. The other was a farmer defending his land. Which one was the hero depends entirely on which lens you look through. Next time: life as a medieval peasant, and the lord who owned the ground beneath your feet. Subscribe, so you don't miss it.",
   },
 ];
 
